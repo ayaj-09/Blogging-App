@@ -1,0 +1,8 @@
+POST http://localhost:3000/user-written-blogs
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MDkyNWMxMTNkNDgyMWM3MjBiMWQ4NSIsImlhdCI6MTc0NjIwMTA4OH0.oT4EPKfyUmZHfVy-wEg3JJTGFKslgd4OFs-nrDSjkNE
+Content-Type: application/json
+
+{
+  "page":1,
+  "draft":false
+}

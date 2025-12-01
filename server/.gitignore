@@ -1,0 +1,4 @@
+.env
+node_modules
+*.json
+write-me-ba896-firebase-adminsdk-fbsvc-810ba4f625.json
